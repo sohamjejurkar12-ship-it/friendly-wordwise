@@ -1,0 +1,36 @@
+{
+  "name": "wordwise",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test src/lib/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/literata": "^5.3.1",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "@jonathanhotono/browser-docx-merger": "1.1.0",
+    "dompurify": "^3.5.1",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.91.0",
+    "mammoth": "^1.13.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "pptx-glimpse": "^5.3.1",
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3"
+  },
+  "description": "A private, local-first document reader and browser-based document toolkit."
+}

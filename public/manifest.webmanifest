@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Wordwise \u2014 Document Reader & Tools",
+  "short_name": "Wordwise",
+  "description": "A private, local-first document reader and toolkit. Read, view, convert, and compress files in your browser.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f1f0eb",
+  "theme_color": "#f1f0eb",
+  "icons": [
+    {
+      "src": "/wordwise-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
